@@ -59,3 +59,20 @@ papier = os.path.join(IMG, "papier.png")
 print("strony:", len(page_files()), "| HTML przed:", round(total_in/1e6,2), "MB, po:", round(total_out/1e6,2), "MB")
 print("obrazy w dist/img:", len(used), "plików,", round(sum(os.path.getsize(os.path.join(DIST,"img",n)) for n in used)/1e6,2), "MB")
 print("suma dist:", round(sum(os.path.getsize(os.path.join(r,f)) for r,_,fs in os.walk(DIST) for f in fs)/1e6,2), "MB")
+
+# mapa strony i robots.txt (adres strony na GitHub Pages)
+SITE = "https://maciejlec.github.io/joga/"
+urls = []
+for root, _, files in os.walk(DIST):
+    for f in files:
+        if f.endswith(".html"):
+            rel = os.path.relpath(os.path.join(root, f), DIST).replace(os.sep, "/")
+            urls.append(SITE + ("" if rel == "index.html" else rel[:-len("index.html")] if rel.endswith("/index.html") else rel))
+urls = sorted(set(urls))
+xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+xml += ["  <url><loc>%s</loc></url>" % u for u in urls]
+xml.append("</urlset>")
+open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(xml) + "\n")
+open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8").write(
+    "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xml\n")
+print("sitemap:", len(urls), "adresów")
