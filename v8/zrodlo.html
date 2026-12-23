@@ -152,6 +152,15 @@ footer .jez{margin-top:28px}footer .oferta{grid-column:1/-1;width:100%;display:g
 /* faktura papieru na wszystkich tłach */
 .panel,.kaf,.arkusz,footer{background-image:var(--papier)}
 body,.pas.s,.quiz,.panel,.kaf,.arkusz,footer{background-size:300px 300px}
+/* telefon: nagłówek w pełnym kolorze (tekst nie prześwituje), mniejsze logo i pasek */
+@media(max-width:760px){
+header{background:var(--morze)}
+header .gg{height:38px;font-size:.84rem}
+header .mm{min-height:62px}
+header .logo img{height:50px}
+header .logo{top:0}
+header.baner .mm{min-height:56px}
+}
 </style>
 </head>
 <body>
