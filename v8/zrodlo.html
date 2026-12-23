@@ -135,6 +135,10 @@ html[lang=en] .hero h1{font-size:clamp(2.1rem,4vw,3.8rem);max-width:none}
 @media(min-width:521px){.hero .start>.karty{grid-column:1;grid-row:2}.hero .start>a:last-child{grid-column:2;grid-row:2;justify-self:start}}
 #wydarzenia .trzy{grid-template-columns:repeat(4,1fr)}
 @media(max-width:1000px){#wydarzenia .trzy{grid-template-columns:repeat(2,1fr)}}
+/* blog: karuzela – artykuły w jednym rzędzie, przewijane w bok */
+#blog .trzy{display:flex;gap:clamp(20px,2.500vw,36px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 18px;scrollbar-width:thin}
+#blog .kaf{flex:0 0 min(380px,82%);scroll-snap-align:start}
+@media(max-width:900px){#blog .trzy{grid-template-columns:none}}
 /* przełącznik języka */
 .jez{display:flex;gap:6px;align-items:center;font-size:.8rem;font-weight:600;letter-spacing:.06em}
 .jez a{text-decoration:none;padding:3px 8px;border:1px solid currentColor;border-radius:8px 0 8px 0;opacity:.8}
