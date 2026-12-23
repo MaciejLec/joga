@@ -1,1 +1,9 @@
+# wyniki budowania (powstają z zrodlo.html przez skrypty w v8/_build)
+v8/index.html
+v8/en/
+v8/uk/
+v8/ko/
+v8/artykuly/
+dist/
+__pycache__/
 .DS_Store
