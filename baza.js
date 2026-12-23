@@ -96,3 +96,5 @@
     s.addEventListener("pointermove",function(e){var x=e.clientX/innerWidth*2-1,y=e.clientY/innerHeight*2-1;w.forEach(function(k){k.style.translate=(x*k.dataset.gl)+"px "+(y*k.dataset.gl)+"px";});});
     s.addEventListener("pointerleave",function(){w.forEach(function(k){k.style.translate="0px 0px";});});});
 })();
+// Telefon: przycisk „Zobacz więcej” pokazuje ukryte pozycje w danej sekcji
+document.querySelectorAll('[data-rozwin]').forEach(function(b){b.addEventListener('click',function(){var box=b.closest('.m-box');if(!box)return;var o=box.classList.toggle('m-open');b.textContent=o?b.dataset.zwin:b.dataset.wiecej;});});
