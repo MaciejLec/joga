@@ -60,6 +60,59 @@ print("strony:", len(page_files()), "| HTML przed:", round(total_in/1e6,2), "MB,
 print("obrazy w dist/img:", len(used), "plików,", round(sum(os.path.getsize(os.path.join(DIST,"img",n)) for n in used)/1e6,2), "MB")
 print("suma dist:", round(sum(os.path.getsize(os.path.join(r,f)) for r,_,fs in os.walk(DIST) for f in fs)/1e6,2), "MB")
 
+# SEO: canonical, hreflang (wersje językowe) i Open Graph – osobno dla każdej strony
+SITE = "https://maciejlec.github.io/joga/"
+LANG_DIR = {"pl": "", "en": "en/", "uk": "uk/", "ko": "ko/"}
+def page_info(rel):
+    """Zwraca (język, nazwa pliku artykułu albo None) dla ścieżki względnej w dist."""
+    for lang in ("en", "uk", "ko"):
+        if rel.startswith(LANG_DIR[lang]):
+            rest = rel[len(LANG_DIR[lang]):]
+            return lang, (rest[len("artykuly/"):] if rest.startswith("artykuly/") else None) if rest != "index.html" else None
+    if rel.startswith("artykuly/"):
+        return "pl", rel[len("artykuly/"):]
+    return "pl", None
+def page_url(lang, slug):
+    if slug is None:
+        return SITE + LANG_DIR[lang]
+    return SITE + LANG_DIR[lang] + "artykuly/" + slug
+seo_pages = []
+for root, _, files in os.walk(DIST):
+    for f in files:
+        if f.endswith(".html"):
+            rel = os.path.relpath(os.path.join(root, f), DIST).replace(os.sep, "/")
+            seo_pages.append(rel)
+for rel in seo_pages:
+    path = os.path.join(DIST, rel)
+    h = open(path, encoding="utf-8").read()
+    if 'rel="canonical"' in h or "</head>" not in h:
+        continue
+    lang, slug = page_info(rel)
+    alts = []
+    for l in ("pl", "en", "uk", "ko"):
+        target = os.path.join(DIST, LANG_DIR[l] + ("artykuly/" + slug if slug else "index.html")) if slug else os.path.join(DIST, LANG_DIR[l] + "index.html")
+        if os.path.exists(target):
+            alts.append('<link rel="alternate" hreflang="%s" href="%s">' % (l, page_url(l, slug)))
+    if alts:
+        alts.append('<link rel="alternate" hreflang="x-default" href="%s">' % page_url("pl", slug))
+    url = page_url(lang, slug)
+    t = re.search(r"<title>(.*?)</title>", h, re.S)
+    d = re.search(r'<meta name="description" content="([^"]*)"', h)
+    title = t.group(1) if t else "JogaUpaya"
+    desc = d.group(1) if d else ""
+    og = ['<link rel="canonical" href="%s">' % url] + alts + [
+        '<meta property="og:type" content="website">',
+        '<meta property="og:site_name" content="JogaUpaya">',
+        '<meta property="og:locale" content="%s">' % {"pl": "pl_PL", "en": "en_US", "uk": "uk_UA", "ko": "ko_KR"}[lang],
+        '<meta property="og:url" content="%s">' % url,
+        '<meta property="og:title" content="%s">' % title,
+        '<meta property="og:description" content="%s">' % desc,
+        '<meta property="og:image" content="%simg/grupa-hero.jpg">' % SITE,
+    ]
+    h = h.replace("</head>", "\n".join(og) + "\n</head>", 1)
+    open(path, "w", encoding="utf-8").write(h)
+print("seo: strony", len(seo_pages))
+
 # mapa strony i robots.txt (adres strony na GitHub Pages)
 SITE = "https://maciejlec.github.io/joga/"
 urls = []
