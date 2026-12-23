@@ -19,7 +19,7 @@ body{font-family:Figtree,system-ui,sans-serif}
 .btn,.karta-p,.quiz .o,.burger{border-radius:14px 0 14px 0}.btn:hover{border-radius:0 14px 0 14px}
 h1,h2{font-weight:300;letter-spacing:-.02em}h2{font-size:clamp(2.1rem,4vw,3.5rem)}h2 b{font-weight:500;color:var(--morze)}h3{font-weight:600}
 /* belka: najpierw przezroczysta na zdjęciu, potem (klasa .baner z baza.js) zielona i przyklejona */
-header{position:absolute;top:38px;left:0;right:0;z-index:40;color:var(--krem)}
+header{position:fixed;top:0;left:0;right:0;z-index:40;color:var(--krem);background:transparent;transition:background-color .6s ease,box-shadow .6s ease}
 header .gg{display:flex;align-items:center;gap:24px;height:62px;font-size:.92rem}
 header .gg .kontakt{flex:1}header .gg .kontakt a[href*="google.com/maps"]{margin-left:auto}header .gg>a{text-decoration:none}
 header .w{width:min(1440px,100% - 48px)}
@@ -30,9 +30,8 @@ header nav{display:grid;grid-template-columns:1fr 1fr;gap:200px;padding:20px 0;f
 header nav div{display:flex;gap:26px;align-items:center}header nav div:last-child{justify-content:flex-end}
 header nav a:not(.btn):hover{text-decoration-color:var(--krem)}
 header .btn{padding:.65em 1.2em}
-header.baner{position:fixed;background:color-mix(in srgb,var(--morze) 95%,transparent);box-shadow:0 8px 28px rgba(38,48,42,.2);animation:wjazd .55s cubic-bezier(.22,1,.36,1)}
-@keyframes wjazd{from{transform:translateY(-130%)}}
-header.baner .gg{height:36px}header.baner nav{padding:9px 0}header.baner .logo{top:-30px}header.baner .logo img{height:80px}
+header.baner{background:color-mix(in srgb,var(--morze) 95%,transparent);box-shadow:0 8px 28px rgba(38,48,42,.2)}
+header .gg{transition:height .6s ease,opacity .4s ease}header.baner .gg{height:36px}header nav{transition:padding .6s ease}header.baner nav{padding:9px 0}
 header.baner :focus-visible,header :focus-visible{outline-color:var(--krem)}
 header .burger{border-color:currentColor;margin-left:auto}
 /* zdjęcie na cały ekran */
@@ -69,7 +68,7 @@ html[lang=en] .hero h1{font-size:clamp(2.1rem,4vw,3.8rem);max-width:none}
 @media(max-width:1420px){header nav{gap:160px;font-size:.92rem}header nav div{gap:16px}header .btn{padding:.6em 1em}}
 @media(max-width:1140px){
  header .mm{position:static;display:flex;align-items:center;min-height:76px}header .logo,header.baner .logo{position:static;transform:none}header .logo img{height:62px}header.baner .logo img{height:50px}header .kreska{background:currentColor}
- header.baner .gg,header.baner .kreska{display:none}header.baner .mm{min-height:66px}
+ header .mm{transition:min-height .6s ease}header .logo img{transition:height .6s ease}header .kreska{transition:opacity .5s ease}header.baner .kreska{opacity:0}header.baner .mm{min-height:66px}
  .menu header{background:var(--morze)}.menu header nav{color:var(--ink);gap:4px}header nav div{display:contents}
  .lista{grid-template-columns:1fr 1fr}
 }

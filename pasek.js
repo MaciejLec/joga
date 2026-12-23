@@ -34,5 +34,5 @@
   PALETY.forEach(function(p){var o=document.createElement("option");o.value=p.id;o.textContent="🎨 "+p.nazwa;if(p.id===zapisana)o.selected=true;k.appendChild(o);});
   k.onchange=function(){zastosuj(k.value);try{localStorage.setItem("upaya-kolory",k.value);}catch(e){}};
   bar.appendChild(a);bar.appendChild(s);bar.appendChild(k);
-  document.body.appendChild(bar);document.body.style.paddingTop="38px";
+  /* pasek wyłączony na stronie */
 })();
