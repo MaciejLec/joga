@@ -82,6 +82,7 @@
       if(g.hasAttribute("data-baner"))g.classList.toggle("baner",y>180);
       if(g.hasAttribute("data-baner")){var lg=g.querySelector(".logo"),li=lg&&lg.querySelector("img"),zw=g.classList.contains("baner");if(li)li.style.height=zw?"60px":"";if(lg)lg.style.top=zw?"-6px":"";}
       if(g.hasAttribute("data-chowaj")){if(y<200||y<ost-4)g.classList.remove("schowany");else if(y>ost+4&&!d.body.classList.contains("menu")&&!g.contains(d.activeElement))g.classList.add("schowany");}}
+    var dl=d.querySelector(".dol");if(dl){var kt=d.getElementById("kontakt"),ft=d.querySelector("footer"),kk=kt?kt.getBoundingClientRect().top:1e9,fk=ft?ft.getBoundingClientRect().top:1e9;dl.classList.toggle("skryty",kk<H*.6||fk<H);}
     ost=y;
     if(ruch)zoom.forEach(function(e){e.style.transform="scale("+(1+Math.min(1,y/H)*.03)+")";});
     os.forEach(function(e){var r=e.getBoundingClientRect();e.style.setProperty("--p",ruch?Math.max(0,Math.min(1,(H*.7-r.top)/r.height)):1);});}

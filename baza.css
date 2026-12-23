@@ -93,9 +93,12 @@ footer .wer{grid-column:1/-1;opacity:.8;font-size:.9rem;margin:0}
  .ceny .c{grid-column:2;grid-row:1}
  .ceny .grupa{border:0;padding:28px 0 8px}.ceny .grupa th{padding:0}.ceny .grupa span{display:block;margin:4px 0 0}
  .ceny .wyr{background:var(--mieta);padding:16px}
- .dol{display:flex;position:fixed;inset:auto 0 0;z-index:50;background:var(--morze-d);color:var(--krem);padding:10px 16px;gap:12px;justify-content:space-between;align-items:center}
- .dol a:not(.btn){font-weight:600;padding:8px 0}.dol .btn{padding:.65em 1.2em}
- body{padding-bottom:64px}
+ .dol{display:flex;position:fixed;inset:auto 0 0;z-index:50;background:var(--morze-d);color:var(--krem);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));gap:10px;align-items:stretch;transition:transform .35s ease}
+ .dol.skryty{transform:translateY(110%)}
+ .dol>*{flex:1 1 0;display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;box-sizing:border-box}
+ .dol a:not(.btn){font-weight:600;border:1.5px solid currentColor;border-radius:999px;padding:.6em 1em;text-decoration:none}
+ .dol .btn{padding:.6em 1em}
+ body{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
