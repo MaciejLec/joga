@@ -80,6 +80,7 @@
   function krok(){czeka=false;var y=scrollY,H=innerHeight;
     if(g){g.classList.toggle("zjechal",y>20);
       if(g.hasAttribute("data-baner"))g.classList.toggle("baner",y>180);
+      if(g.hasAttribute("data-baner")){var lg=g.querySelector(".logo"),li=lg&&lg.querySelector("img"),zw=g.classList.contains("baner");if(li)li.style.height=zw?"60px":"";if(lg)lg.style.top=zw?"-6px":"";}
       if(g.hasAttribute("data-chowaj")){if(y<200||y<ost-4)g.classList.remove("schowany");else if(y>ost+4&&!d.body.classList.contains("menu")&&!g.contains(d.activeElement))g.classList.add("schowany");}}
     ost=y;
     if(ruch)zoom.forEach(function(e){e.style.transform="scale("+(1+Math.min(1,y/H)*.03)+")";});
