@@ -25,7 +25,7 @@
   zastosuj(zapisana);
 
   var bar=document.createElement("div");
-  bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:9999;height:38px;background:rgba(0,0,0,.8);color:#fff;font:13px system-ui,sans-serif;padding:0 10px;display:flex;gap:8px;align-items:center;justify-content:center";
+  bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:9999;height:38px;background:linear-gradient(180deg,rgba(38,58,47,.9),rgba(38,58,47,.45));color:#fff;font:13px system-ui,sans-serif;padding:0 10px;display:flex;gap:8px;align-items:center;justify-content:center";
   var a=document.createElement("a");a.href="../index.html";a.textContent="← lista";a.style.cssText="color:#fff;white-space:nowrap";
   var s=document.createElement("select");s.setAttribute("aria-label","Wersja strony");s.style.cssText="font-size:13px;padding:3px 6px;max-width:calc(100vw - 200px);min-width:0;flex:0 1 auto";
   WERSJE.forEach(function(w){var o=document.createElement("option");o.value="../"+w.folder+"/index.html";o.textContent=w.data+" · "+w.nazwa;if(w.folder===biezaca)o.selected=true;s.appendChild(o);});
