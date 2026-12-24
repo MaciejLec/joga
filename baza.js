@@ -80,7 +80,7 @@
   function krok(){czeka=false;var y=scrollY,H=innerHeight;
     if(g){g.classList.toggle("zjechal",y>20);
       if(g.hasAttribute("data-baner"))g.classList.toggle("baner",y>180);
-      if(g.hasAttribute("data-baner")){var lg=g.querySelector(".logo"),li=lg&&lg.querySelector("img"),zw=g.classList.contains("baner");if(li)li.style.height=zw?"60px":"";if(lg)lg.style.top=zw?"-6px":"";}
+      if(g.hasAttribute("data-baner")){var lg=g.querySelector(".logo"),li=lg&&lg.querySelector("img"),zw=g.classList.contains("baner");var wid=innerWidth>760;if(li)li.style.height=zw?(wid?"70px":"60px"):"";if(lg)lg.style.top=zw?(wid?"-10px":"-6px"):"";}
       if(g.hasAttribute("data-chowaj")){if(y<200||y<ost-4)g.classList.remove("schowany");else if(y>ost+4&&!d.body.classList.contains("menu")&&!g.contains(d.activeElement))g.classList.add("schowany");}}
     var dl=d.querySelector(".dol");if(dl){var kt=d.getElementById("kontakt"),ft=d.querySelector("footer"),kk=kt?kt.getBoundingClientRect().top:1e9,fk=ft?ft.getBoundingClientRect().top:1e9;dl.classList.toggle("skryty",kk<H*.6||fk<H);}
     ost=y;
@@ -93,7 +93,7 @@
   // Ruch kursora: warstwy przesuwają się o maks. 8 px
   if(ruch&&matchMedia("(hover: hover)").matches)all("[data-kursor]").forEach(function(s){
     var w=all("[data-gl]",s);
-    s.addEventListener("pointermove",function(e){var x=e.clientX/innerWidth*2-1,y=e.clientY/innerHeight*2-1;w.forEach(function(k){k.style.translate=(x*k.dataset.gl)+"px "+(y*k.dataset.gl)+"px";});});
+    var px=0,py=0,pq=false;s.addEventListener("pointermove",function(e){px=e.clientX/innerWidth*2-1;py=e.clientY/innerHeight*2-1;if(!pq){pq=true;requestAnimationFrame(function(){pq=false;w.forEach(function(k){k.style.translate=(px*k.dataset.gl)+"px "+(py*k.dataset.gl)+"px";});});}});
     s.addEventListener("pointerleave",function(){w.forEach(function(k){k.style.translate="0px 0px";});});});
 })();
 // Telefon: przycisk „Zobacz więcej” pokazuje ukryte pozycje w danej sekcji
