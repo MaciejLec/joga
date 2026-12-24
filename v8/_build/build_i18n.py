@@ -215,7 +215,7 @@ T = [
  'лише 10 zł', '10 zł만'),
 ("Indywidualnie<span>", "Private<span>", "Індивідуально<span>", "개인 수업<span>"),
 ("gdy masz szczególne potrzeby", "if you have specific needs", "якщо маєте особливі потреби", "특별한 필요가 있다면"),
-("Zajęcia indywidualne, 1 godzina", "Private class, 1 hour", "Індивідуальне заняття, 1 година", "개인 수업, 1시간"),
+("Zajęcia indywidualne,<br>1 godzina", "Private class,<br>1 hour", "Індивідуальне заняття,<br>1 година", "개인 수업,<br>1시간"),
 ("Zobacz grafik i zapisz się", "See schedule and book", "Переглянути розклад і записатися", "시간표 보고 신청하기"),
 ("Karnet opłacasz u nauczyciela na zajęciach.", "You pay for passes with the teacher during class.",
  "Абонемент оплачуєте у викладача під час заняття.", "이용권은 수업 중 강사에게 결제하시면 돼요."),
