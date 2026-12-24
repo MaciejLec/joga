@@ -24,6 +24,13 @@
   function menu(on){d.body.classList.toggle("menu",on);b.setAttribute("aria-expanded",on);b.textContent=on?TX.zamknij:TX.menu;}
   if(b){b.onclick=function(){menu(!d.body.classList.contains("menu"));};
     all("header nav a").forEach(function(a){a.addEventListener("click",function(){menu(false);});});
+    /* link z menu: przewiń tak, by pierwsza treść sekcji była tuż pod nagłówkiem */
+    all("header nav a[href^='#']").forEach(function(a){a.addEventListener("click",function(e){
+      var id=a.getAttribute("href"),t=d.querySelector(id);if(!t)return;e.preventDefault();
+      var hd=d.querySelector("header"),dest=t.firstElementChild||t,
+          y=dest.getBoundingClientRect().top+scrollY-(hd?hd.getBoundingClientRect().bottom:0)-40;
+      scrollTo({top:Math.max(0,y),behavior:"smooth"});
+      if(history.replaceState)history.replaceState(null,"",id);});});
     d.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.body.classList.contains("menu")){menu(false);b.focus();}});}
 
   // Logotypy kart: jeśli pliku nie ma w img/, zostaje nazwa tekstem
