@@ -80,7 +80,7 @@
   function krok(){czeka=false;var y=scrollY,H=innerHeight;
     if(g){g.classList.toggle("zjechal",y>20);
       if(g.hasAttribute("data-baner"))g.classList.toggle("baner",y>180);
-      if(g.hasAttribute("data-baner")){var lg=g.querySelector(".logo"),li=lg&&lg.querySelector("img"),zw=g.classList.contains("baner");var wid=innerWidth>760;if(li)li.style.height=zw?(wid?"70px":"60px"):"";if(lg)lg.style.top=zw?(wid?"-10px":"-6px"):"";}
+      if(g.hasAttribute("data-baner")){var lg=g.querySelector(".logo"),li=lg&&lg.querySelector("img"),zw=g.classList.contains("baner");var wid=innerWidth>760;if(li)li.style.height=zw?(wid?"70px":"44px"):"";if(lg)lg.style.top=zw?(wid?"-10px":"-6px"):"";}
       if(g.hasAttribute("data-chowaj")){if(y<200||y<ost-4)g.classList.remove("schowany");else if(y>ost+4&&!d.body.classList.contains("menu")&&!g.contains(d.activeElement))g.classList.add("schowany");}}
     var dl=d.querySelector(".dol");if(dl){var kt=d.getElementById("kontakt"),ft=d.querySelector("footer"),kk=kt?kt.getBoundingClientRect().top:1e9,fk=ft?ft.getBoundingClientRect().top:1e9;dl.classList.toggle("skryty",kk<H*.6||fk<H);}
     ost=y;

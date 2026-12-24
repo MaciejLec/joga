@@ -216,11 +216,12 @@ header.baner .mm{min-height:56px}
 #ludzie .ludzie{grid-template-columns:repeat(3,1fr);gap:18px 10px}
 #ludzie .ludzie img{margin:0 0 8px}
 #ludzie .ludzie figcaption{font-size:.78rem;line-height:1.35}
-#cennik .arkusz{padding:8px 12px;margin:18px 0}
+#cennik .arkusz{padding:6px 12px;margin:12px 0}
 #cennik .ceny th,#cennik .ceny td{padding:8px 6px;font-size:.85rem;line-height:1.35}
 #cennik .ceny thead,#cennik .ceny td.d,#cennik .ceny .grupa span{display:none}
-#cennik .ceny .grupa th{padding:10px 6px 4px;font-size:1.02rem}
-#cennik .ceny tr:not(.grupa) th,#cennik .ceny tr:not(.grupa) td{padding:7px 6px}
+#cennik .ceny .grupa th{padding:8px 6px 2px;font-size:1.02rem}
+#cennik .ceny tr:not(.grupa) th,#cennik .ceny tr:not(.grupa) td{padding:4px 6px}
+#cennik{padding-block:24px}
 #cennik .akcje{margin-top:14px}
 #cennik .akcje span{font-size:.9rem}
 #korzysci .korzysci{gap:18px 14px;margin-top:24px}
@@ -230,6 +231,26 @@ header.baner .mm{min-height:56px}
 #pytania .foto{aspect-ratio:3/2;max-height:150px;margin-top:16px}
 #pytania details{padding-block:10px}
 #pytania summary{font-size:1rem}
+#cennik .akcje span{display:none}
+/* telefon: jeden rząd nagłówka – logo po lewej, języki i menu po prawej */
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px;min-height:64px;transition:min-height .4s ease,background-color .4s ease}
+header.baner{min-height:56px}
+header>.gg,header>.mm{display:contents}
+header .logo{order:1;position:static;transform:none;top:auto;flex:none;display:block}
+header .logo img{height:50px;width:auto;transition:height .4s ease}
+header .jez{order:2;display:flex;align-items:center;gap:4px;margin-left:auto}
+header .burger{order:3;margin-left:0;flex:none}
+header nav{order:4}
+}
+/* komputer: cennik na jednym ekranie – dwie kolumny */
+@media(min-width:761px){
+#cennik .arkusz{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(32px,4vw,64px);padding:clamp(20px,2.5vw,36px);margin:24px 0 0}
+#cennik{padding-block:clamp(40px,4.5vw,56px)}
+#cennik .ceny th,#cennik .ceny td{padding:9px 10px}
+#cennik .ceny td.d{font-size:.92rem}
+#cennik .ceny tbody th{width:40%}
+#cennik .ceny .grupa th{padding-top:14px}
+#cennik .ceny thead th{padding:4px 10px 6px}
 }
 .m-btn{display:none}
 </style>
@@ -311,22 +332,22 @@ header.baner .mm{min-height:56px}
 
 <section class="m-box pas" id="galeria"><div class="w"><h2>Zobacz <b>nasze studio</b></h2><div class="galeria"><img src="../img/galeria-1.jpg" alt="Drewniane drabinki i liny w jasnej sali JogaUpaya" loading="lazy"><img src="../img/galeria-2.jpg" alt="Sala JogaUpaya z drabinkami i rośliną przy oknie" loading="lazy"><img src="../img/galeria-3.jpg" alt="Dzwonki wietrzne i roślina przy oknie w studio" loading="lazy"><img class="m-extra" src="../img/galeria-4.jpg" alt="Klocki, koc i poduszka na podłodze studia" loading="lazy"><img class="m-extra" src="../img/galeria-5.jpg" alt="Detal studia: dzwonek, figurka i rama na ścianie" loading="lazy"></div></div><button class="m-btn" type="button" data-rozwin data-wiecej="Zobacz więcej zdjęć" data-zwin="Zwiń">Zobacz więcej zdjęć</button></section>
 
-<section class="m-box pas s" id="cennik"><div class="w"><h2>Ile kosztuje <b>dobry początek?</b></h2><div class="arkusz"><table class="ceny"><thead><tr><th scope="col">Opcja</th><th scope="col">Najlepsza, gdy…</th><th scope="col">Cena</th></tr></thead><tbody>
+<section class="m-box pas s" id="cennik"><div class="w"><h2>Ile kosztuje <b>dobry początek?</b></h2><div class="arkusz"><table class="ceny ceny-a"><thead><tr><th scope="col">Opcja</th><th scope="col">Najlepsza, gdy…</th><th scope="col">Cena</th></tr></thead><tbody>
     <tr class="grupa"><th colspan="3" scope="colgroup">Na próbę<span>sprawdzasz, czy to dla Ciebie</span></th></tr>
     <tr data-g="raz"><th scope="row">Pierwsze zajęcia próbne</th><td class="d">gdy nigdy u nas nie ćwiczyłaś, nie ćwiczyłeś</td><td class="c">0 zł</td></tr>
     <tr data-g="raz"><th scope="row">Jedno wejście</th><td class="d">gdy chcesz przyjść bez planu</td><td class="c">60 zł</td></tr>
     <tr class="grupa"><th colspan="3" scope="colgroup">Kurs<span>uczysz się od zera w stałej grupie</span></th></tr>
     <tr data-g="kurs" class=wyr><th scope="row">Podstawy Jogi, 8 spotkań <br><small>Polecany na start</small></th><td class="d">gdy zaczynasz i chcesz solidnych podstaw</td><td class="c">360 zł</td></tr>
     <tr data-g="kurs"><th scope="row">Podstawy Jogi, 16 spotkań</th><td class="d">gdy wolisz spokojniejsze tempo nauki</td><td class="c">620 zł</td></tr>
-    <tr class="grupa"><th colspan="3" scope="colgroup">Regularnie<span>wchodzisz w swój rytm</span></th></tr>
+    <tr class="grupa m-extra"><th colspan="3" scope="colgroup">Indywidualnie<span>tylko Ty i nauczyciel</span></th></tr>
+    <tr data-g="raz" class="m-extra"><th scope="row">Zajęcia indywidualne, 1 godzina</th><td class="d">gdy masz szczególne potrzeby</td><td class="c">250 zł</td></tr>
+  </tbody></table><table class="ceny ceny-b"><thead><tr><th scope="col">Opcja</th><th scope="col">Najlepsza, gdy…</th><th scope="col">Cena</th></tr></thead><tbody><tr class="grupa"><th colspan="3" scope="colgroup">Regularnie<span>wchodzisz w swój rytm</span></th></tr>
     <tr data-g="karnet"><th scope="row">Karnet na 4 wejścia</th><td class="d">gdy ćwiczysz raz w tygodniu</td><td class="c">200 zł</td></tr>
     <tr data-g="karnet"><th scope="row">Karnet na 8 wejść</th><td class="d">gdy ćwiczysz 2 razy w tygodniu</td><td class="c">340 zł</td></tr>
     <tr data-g="karnet" class="m-extra"><th scope="row">Karnet na 12 wejść</th><td class="d">gdy ćwiczysz 3 razy w tygodniu</td><td class="c">480 zł</td></tr>
     <tr data-g="karnet" class="m-extra"><th scope="row">OPEN na miesiąc</th><td class="d">gdy chcesz przychodzić bez limitu</td><td class="c">550 zł</td></tr>
     <tr data-g="karnet"><th scope="row">MultiSport i Medicover Sport</th><td class="d">gdy masz kartę sportową</td><td class="c">tylko 10 zł</td></tr>
-    <tr class="grupa m-extra"><th colspan="3" scope="colgroup">Indywidualnie<span>tylko Ty i nauczyciel</span></th></tr>
-    <tr data-g="raz" class="m-extra"><th scope="row">Zajęcia indywidualne, 1 godzina</th><td class="d">gdy masz szczególne potrzeby</td><td class="c">250 zł</td></tr>
-  </tbody></table></div><div class="akcje"><a class="btn" href="https://wod.guru/grafik/jogaupaya">Zobacz grafik i zapisz się</a><span>Karnet opłacasz u nauczyciela na zajęciach.</span></div><button class="m-btn" type="button" data-rozwin data-wiecej="Zobacz wszystkie ceny" data-zwin="Zwiń">Zobacz wszystkie ceny</button></div></section>
+    </tbody></table></div><div class="akcje"><a class="btn" href="https://wod.guru/grafik/jogaupaya">Zobacz grafik i zapisz się</a><span>Karnet opłacasz u nauczyciela na zajęciach.</span></div><button class="m-btn" type="button" data-rozwin data-wiecej="Zobacz wszystkie ceny" data-zwin="Zwiń">Zobacz wszystkie ceny</button></div></section>
 
 <section class="pas"><div class="w"><h2>Oni też <b>kiedyś zaczynali</b></h2><div class="kar-wrap"><button type="button" class="strz" data-dir="-1" aria-label="Poprzednia opinia">&#8249;</button><div class="opinie karuzela" data-karuzela>
     <blockquote><p>„Byłem na jodze w różnych miejscach, ale zdecydowanie Upaya najbardziej mi przypadła do gustu.”</p><cite>Michał I., Google</cite></blockquote>
