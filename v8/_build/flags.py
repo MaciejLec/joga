@@ -23,7 +23,7 @@ _KR_TRIGRAMS = (
 
 FLAG_SVG = {
     # Polska: 8:5
-    "pl": ('<img class="flag" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAUCAIAAABj86gYAAAAJUlEQVR42mP4T2PAMGrBqAWjFtDBgjsiNjRFoxaMWjBqAR0sAACagTOMy10HNwAAAABJRU5ErkJggg==" alt="" aria-hidden="true" width="16" height="10">'),  # PNG (obraz nie jest odwracany przez Smart Invert)
+    "pl": ('<svg class="flag" viewBox="0 0 30 20" role="img" aria-hidden="true"><rect width="30" height="10" fill="#ffffff"/><rect y="10" width="30" height="10" fill="#dc143c"/></svg>'),  # Polska: 3:2 (jak UK i KO)
     # Ukraina: 3:2
     "uk": ('<svg class="flag" viewBox="0 0 30 20" role="img" aria-hidden="true">'
            '<rect width="30" height="10" fill="#005bbb"/><rect y="10" width="30" height="10" fill="#ffd500"/></svg>'),
