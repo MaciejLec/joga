@@ -211,6 +211,25 @@ header.baner .mm{min-height:56px}
 #szkola p{font-size:.95rem;line-height:1.5}
 #szkola p.mysl{font-size:1.02rem;margin-bottom:12px}
 #szkola .foto{aspect-ratio:16/9;max-height:190px;margin-top:22px}
+/* telefon: ludzie, cennik, korzyści i pytania też na jednym ekranie */
+#ludzie,#cennik,#korzysci,#pytania{padding-block:32px}
+#ludzie .ludzie{grid-template-columns:repeat(3,1fr);gap:18px 10px}
+#ludzie .ludzie img{margin:0 0 8px}
+#ludzie .ludzie figcaption{font-size:.78rem;line-height:1.35}
+#cennik .arkusz{padding:8px 12px;margin:18px 0}
+#cennik .ceny th,#cennik .ceny td{padding:8px 6px;font-size:.85rem;line-height:1.35}
+#cennik .ceny thead,#cennik .ceny td.d,#cennik .ceny .grupa span{display:none}
+#cennik .ceny .grupa th{padding:10px 6px 4px;font-size:1.02rem}
+#cennik .ceny tr:not(.grupa) th,#cennik .ceny tr:not(.grupa) td{padding:7px 6px}
+#cennik .akcje{margin-top:14px}
+#cennik .akcje span{font-size:.9rem}
+#korzysci .korzysci{gap:18px 14px;margin-top:24px}
+#korzysci .korzysci svg{width:32px;height:32px;margin-bottom:8px}
+#korzysci .korzysci h3{font-size:1.05rem}
+#korzysci .korzysci p{font-size:.88rem;line-height:1.45;margin:0}
+#pytania .foto{aspect-ratio:3/2;max-height:150px;margin-top:16px}
+#pytania details{padding-block:10px}
+#pytania summary{font-size:1rem}
 }
 .m-btn{display:none}
 </style>
@@ -282,7 +301,7 @@ header.baner .mm{min-height:56px}
   <div><h3>Miejsce na Krzykach</h3><p>Jasna sala z widokiem na zachód słońca i łatwy dojazd.</p></div>
 </div></div></section>
 
-<section class="pas"><div class="w"><h2>Ludzie, którzy <b>Cię poprowadzą</b></h2><div class="ludzie">
+<section class="pas" id="ludzie"><div class="w"><h2>Ludzie, którzy <b>Cię poprowadzą</b></h2><div class="ludzie">
     <figure><img class="foto" src="../img/n-bartosz-kadr.jpg" alt="Bartosz Ślusarski" loading="lazy" width="640" height="800"><figcaption><b>Bartosz Ślusarski</b><br>dyplomowany nauczyciel metody Iyengara, założyciel</figcaption></figure>
     <figure><img class="foto" src="../img/n-agata-kadr.jpg" alt="Agata Jankowska" loading="lazy" width="640" height="800"><figcaption><b>Agata Jankowska</b><br>joga, Power Joga</figcaption></figure>
     <figure><img class="foto" src="../img/n-ania-nowy.jpg" alt="Ania" loading="lazy" width="640" height="800"><figcaption><b>Ania</b><br><span class=tbd>[specjalizacja]</span></figcaption></figure>
@@ -292,22 +311,22 @@ header.baner .mm{min-height:56px}
 
 <section class="m-box pas" id="galeria"><div class="w"><h2>Zobacz <b>nasze studio</b></h2><div class="galeria"><img src="../img/galeria-1.jpg" alt="Drewniane drabinki i liny w jasnej sali JogaUpaya" loading="lazy"><img src="../img/galeria-2.jpg" alt="Sala JogaUpaya z drabinkami i rośliną przy oknie" loading="lazy"><img src="../img/galeria-3.jpg" alt="Dzwonki wietrzne i roślina przy oknie w studio" loading="lazy"><img class="m-extra" src="../img/galeria-4.jpg" alt="Klocki, koc i poduszka na podłodze studia" loading="lazy"><img class="m-extra" src="../img/galeria-5.jpg" alt="Detal studia: dzwonek, figurka i rama na ścianie" loading="lazy"></div></div><button class="m-btn" type="button" data-rozwin data-wiecej="Zobacz więcej zdjęć" data-zwin="Zwiń">Zobacz więcej zdjęć</button></section>
 
-<section class="pas s" id="cennik"><div class="w"><h2>Ile kosztuje <b>dobry początek?</b></h2><div class="arkusz"><table class="ceny"><thead><tr><th scope="col">Opcja</th><th scope="col">Najlepsza, gdy…</th><th scope="col">Cena</th></tr></thead><tbody>
+<section class="m-box pas s" id="cennik"><div class="w"><h2>Ile kosztuje <b>dobry początek?</b></h2><div class="arkusz"><table class="ceny"><thead><tr><th scope="col">Opcja</th><th scope="col">Najlepsza, gdy…</th><th scope="col">Cena</th></tr></thead><tbody>
     <tr class="grupa"><th colspan="3" scope="colgroup">Na próbę<span>sprawdzasz, czy to dla Ciebie</span></th></tr>
     <tr data-g="raz"><th scope="row">Pierwsze zajęcia próbne</th><td class="d">gdy nigdy u nas nie ćwiczyłaś, nie ćwiczyłeś</td><td class="c">0 zł</td></tr>
     <tr data-g="raz"><th scope="row">Jedno wejście</th><td class="d">gdy chcesz przyjść bez planu</td><td class="c">60 zł</td></tr>
     <tr class="grupa"><th colspan="3" scope="colgroup">Kurs<span>uczysz się od zera w stałej grupie</span></th></tr>
     <tr data-g="kurs" class=wyr><th scope="row">Podstawy Jogi, 8 spotkań <br><small>Polecany na start</small></th><td class="d">gdy zaczynasz i chcesz solidnych podstaw</td><td class="c">360 zł</td></tr>
     <tr data-g="kurs"><th scope="row">Podstawy Jogi, 16 spotkań</th><td class="d">gdy wolisz spokojniejsze tempo nauki</td><td class="c">620 zł</td></tr>
-    <tr class="grupa"><th colspan="3" scope="colgroup">Regularnie<span>wchodzisz w swój rytm</span></th></tr>
+    <tr class="grupa m-extra"><th colspan="3" scope="colgroup">Regularnie<span>wchodzisz w swój rytm</span></th></tr>
     <tr data-g="karnet"><th scope="row">Karnet na 4 wejścia</th><td class="d">gdy ćwiczysz raz w tygodniu</td><td class="c">200 zł</td></tr>
     <tr data-g="karnet"><th scope="row">Karnet na 8 wejść</th><td class="d">gdy ćwiczysz 2 razy w tygodniu</td><td class="c">340 zł</td></tr>
-    <tr data-g="karnet"><th scope="row">Karnet na 12 wejść</th><td class="d">gdy ćwiczysz 3 razy w tygodniu</td><td class="c">480 zł</td></tr>
-    <tr data-g="karnet"><th scope="row">OPEN na miesiąc</th><td class="d">gdy chcesz przychodzić bez limitu</td><td class="c">550 zł</td></tr>
-    <tr data-g="karnet"><th scope="row">MultiSport i Medicover Sport</th><td class="d">gdy masz kartę sportową</td><td class="c">tylko 10 zł</td></tr>
-    <tr class="grupa"><th colspan="3" scope="colgroup">Indywidualnie<span>tylko Ty i nauczyciel</span></th></tr>
-    <tr data-g="raz"><th scope="row">Zajęcia indywidualne, 1 godzina</th><td class="d">gdy masz szczególne potrzeby</td><td class="c">250 zł</td></tr>
-  </tbody></table></div><div class="akcje"><a class="btn" href="https://wod.guru/grafik/jogaupaya">Zobacz grafik i zapisz się</a><span>Karnet opłacasz u nauczyciela na zajęciach.</span></div></div></section>
+    <tr data-g="karnet" class="m-extra"><th scope="row">Karnet na 12 wejść</th><td class="d">gdy ćwiczysz 3 razy w tygodniu</td><td class="c">480 zł</td></tr>
+    <tr data-g="karnet" class="m-extra"><th scope="row">OPEN na miesiąc</th><td class="d">gdy chcesz przychodzić bez limitu</td><td class="c">550 zł</td></tr>
+    <tr data-g="karnet" class="m-extra"><th scope="row">MultiSport i Medicover Sport</th><td class="d">gdy masz kartę sportową</td><td class="c">tylko 10 zł</td></tr>
+    <tr class="grupa m-extra"><th colspan="3" scope="colgroup">Indywidualnie<span>tylko Ty i nauczyciel</span></th></tr>
+    <tr data-g="raz" class="m-extra"><th scope="row">Zajęcia indywidualne, 1 godzina</th><td class="d">gdy masz szczególne potrzeby</td><td class="c">250 zł</td></tr>
+  </tbody></table></div><div class="akcje"><a class="btn" href="https://wod.guru/grafik/jogaupaya">Zobacz grafik i zapisz się</a><span>Karnet opłacasz u nauczyciela na zajęciach.</span></div><button class="m-btn" type="button" data-rozwin data-wiecej="Zobacz wszystkie ceny" data-zwin="Zwiń">Zobacz wszystkie ceny</button></div></section>
 
 <section class="pas"><div class="w"><h2>Oni też <b>kiedyś zaczynali</b></h2><div class="kar-wrap"><button type="button" class="strz" data-dir="-1" aria-label="Poprzednia opinia">&#8249;</button><div class="opinie karuzela" data-karuzela>
     <blockquote><p>„Byłem na jodze w różnych miejscach, ale zdecydowanie Upaya najbardziej mi przypadła do gustu.”</p><cite>Michał I., Google</cite></blockquote>

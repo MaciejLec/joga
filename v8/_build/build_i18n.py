@@ -63,6 +63,7 @@ T = [
 ("Zobacz terminy", "See dates", "Дивитися дати", "일정 보기"),
 ("Zobacz wszystkie artykuły", "See all articles", "Усі статті", "모든 기사 보기"),
 ("Zobacz wszystkie wydarzenia", "See all events", "Усі події", "모든 행사 보기"),
+("Zobacz wszystkie ceny", "See all prices", "Усі ціни", "모든 가격 보기"),
 ("Zobacz więcej zdjęć", "See more photos", "Більше фото", "사진 더 보기"),
 ("Zobacz więcej pytań", "See more questions", "Більше запитань", "더 많은 질문 보기"),
 ("Zwiń", "Show less", "Згорнути", "접기"),
