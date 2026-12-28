@@ -9,6 +9,44 @@ SRC = V8 + "/zrodlo.html"
 
 # (polski tekst z zrodlo.html, en, uk, ko)
 T = [
+# --- przebudowa 2026: nowe elementy
+("Na wiadomości odpisujemy na WhatsAppie. Na Facebooku i Instagramie pokazujemy, co u nas słychać, ale nie odbieramy tam wiadomości.",
+ "We reply to messages on WhatsApp. On Facebook and Instagram we show what’s new at the studio, but we don’t take messages there.",
+ "Ми відповідаємо на повідомлення у WhatsApp. У Facebook і Instagram ми показуємо, що в нас нового, але повідомлень там не приймаємо.",
+ "문의는 WhatsApp으로 답해 드려요. Facebook과 Instagram에서는 스튜디오 소식을 보여 드리지만, 그곳에서는 메시지를 받지 않아요."),
+("Autorska interpretacja szkoły.", "The studio’s own interpretation.", "Авторське тлумачення студії.", "스튜디오의 자체 해석이에요."),
+("Upaya to sztuka odnajdywania właściwych środków na drodze do siebie. Joga nie jest celem samym w sobie, lecz narzędziem poznania, przemiany i rozwoju świadomości. Nie istnieje jedna droga odpowiednia dla wszystkich, ale każdy może odnaleźć drogę odpowiednią dla siebie.",
+ "Upaya is the art of finding the right means on the way to yourself. Yoga is not a goal in itself but a tool for knowing yourself, for change and for growing awareness. There is no single path that suits everyone, but everyone can find the path that suits them.",
+ "Упая — це мистецтво знаходити правильні засоби на шляху до себе. Йога не є метою сама по собі, а є інструментом пізнання, змін і розвитку усвідомленості. Єдиного шляху, що підходить усім, немає, але кожен може знайти свій.",
+ "우파야는 자기 자신에게 이르는 길에서 알맞은 수단을 찾는 기술이에요. 요가는 그 자체가 목표가 아니라, 나를 알고 변화하며 의식을 키우는 도구예요. 모두에게 맞는 하나의 길은 없지만, 누구나 자신에게 맞는 길을 찾을 수 있어요."),
+("<br>vinyasa</figcaption>", "<br>vinyasa</figcaption>", "<br>віньяса</figcaption>", "<br>빈야사</figcaption>"),
+("<br>hatha</figcaption>", "<br>hatha</figcaption>", "<br>хатга</figcaption>", "<br>하타</figcaption>"),
+("<br>pilates, vinyasa, joga dla seniorów, ashtanga</figcaption>", "<br>Pilates, vinyasa, yoga for seniors, ashtanga</figcaption>", "<br>пілатес, віньяса, йога для старших, аштанга</figcaption>", "<br>필라테스, 빈야사, 시니어 요가, 아쉬탕가</figcaption>"),
+("<br>power, joga regeneracyjna</figcaption>", "<br>power, restorative yoga</figcaption>", "<br>power, відновлювальна йога</figcaption>", "<br>파워, 회복 요가</figcaption>"),
+("dyplomowany nauczyciel metody Iyengara, założyciel. Joga ogólna, kursy podstawowe i średniozaawansowane (Iyengar), mobility, joga dla seniorów, w ciąży i po porodzie",
+ "certified Iyengar teacher, founder. General yoga, basic and intermediate courses (Iyengar), mobility, yoga for seniors, during and after pregnancy",
+ "сертифікований викладач методу Айєнгара, засновник. Загальна йога, базові та середні курси (Айєнгар), мобільність, йога для старших, під час вагітності та після пологів",
+ "공인 아이엔가르 강사이자 설립자. 일반 요가, 입문 및 중급 코스(아이엔가르), 모빌리티, 시니어 요가, 임신 중 및 출산 후 요가"),
+("<br>joga ogólna, kursy podstawowe i średniozaawansowane metodą Iyengara</figcaption>",
+ "<br>general yoga, basic and intermediate courses in the Iyengar method</figcaption>",
+ "<br>загальна йога, базові та середні курси за методом Айєнгара</figcaption>",
+ "<br>일반 요가, 아이엔가르 메소드의 입문 및 중급 코스</figcaption>"),
+("Zdjęcie Mirelli – do uzupełnienia", "Photo of Mirella – to be added", "Фото Мірелли – буде додано", "미렐라 사진 – 준비 중"),
+("<b>Mirella</b>", "<b>Mirella</b>", "<b>Мірелла</b>", "<b>미렐라</b>"),
+("Warsztaty <b>i terminy</b>", "Workshops <b>and dates</b>", "Майстер-класи <b>і дати</b>", "워크숍 <b>및 일정</b>"),
+("Warsztaty", "Workshops", "Майстер-класи", "워크숍"),
+("Nauczyciele", "Teachers", "Викладачі", "강사진"),
+("Sklepik", "Shop", "Крамничка", "샵"),
+("Najbliższe warsztaty ogłosimy wkrótce.", "We’ll announce the next workshops soon.", "Найближчі майстер-класи ми оголосимо незабаром.", "다음 워크숍은 곧 공지할게요."),
+("[Lista warsztatów: temat, data, prowadzący, cena, zapis. Pojawi się po podaniu terminów.]",
+ "[Workshop list: topic, date, teacher, price, sign-up. It will appear once dates are set.]",
+ "[Список майстер-класів: тема, дата, викладач, ціна, запис. З’явиться, щойно будуть дати.]",
+ "[워크숍 목록: 주제, 날짜, 강사, 가격, 신청. 일정이 정해지면 표시됩니다.]"),
+("Liny (sznury) do ćwiczenia jogi.", "Ropes (straps) for yoga practice.", "Линки (мотузки) для занять йогою.", "요가 연습용 끈(로프)이에요."),
+("Liny (sznury) do ćwiczenia jogi", "Ropes (straps) for yoga practice", "Линки (мотузки) для занять йогою", "요가 연습용 끈(로프)"),
+("[nazwa produktu]", "[product name]", "[назва товару]", "[제품명]"),
+("[cena – do uzupełnienia]", "[price – to be added]", "[ціна – буде додано]", "[가격 – 추후 공지]"),
+("Zapytaj na WhatsAppie", "Ask on WhatsApp", "Запитати у WhatsApp", "WhatsApp으로 문의"),
 # --- head
 ("JogaUpaya – najlepsze studio jogi na początek | Wrocław Krzyki",
  "JogaUpaya – the best yoga studio to start with | Wrocław Krzyki",
@@ -161,10 +199,10 @@ T = [
  "We don’t fit you to the pose. We fit the pose to you.",
  "Ми не підлаштовуємо вас під позу. Ми підлаштовуємо позу під вас.",
  "자세에 여러분을 맞추지 않아요. 자세를 여러분에게 맞춥니다."),
-('Uczymy metodą B.K.S. Iyengara na wrocławskich Krzykach od 2017 roku.',
- 'We teach B.K.S. Iyengar’s method in Wrocław’s Krzyki district since 2017.',
- 'Викладаємо метод B.K.S. Айєнгара у вроцлавському районі Кшики з 2017 року.',
- '우리는 브로츠와프 크시키에서 2017년부터 B.K.S. 아이엔가르 메소드를 가르치고 있어요.'),
+('Od 2017 roku uczymy na wrocławskich Krzykach metodą B.K.S. Iyengara i nie tylko. Czasem sięgamy też po elementy inspirowane innymi formami ruchu.',
+ 'Since 2017 we have taught B.K.S. Iyengar’s method on Wrocław’s Krzyki, and more. Sometimes we also draw on elements inspired by other forms of movement.',
+ 'Від 2017 року ми викладаємо метод B.K.S. Айєнгара у вроцлавському районі Кшики і не тільки. Інколи ми також беремо елементи, натхнені іншими формами руху.',
+ '2017년부터 브로츠와프 크시키에서 B.K.S. 아이엔가르 메소드와 그 밖의 수업을 가르치고 있어요. 때로는 다른 움직임 형식에서 영감을 받은 요소도 활용해요.'),
 # --- ludzie
 ("Ludzie, którzy <b>Cię poprowadzą</b>", "The people who <b>will guide you</b>",
  "Люди, які <b>проведуть вас</b>", "<b>여러분을 이끌어 줄</b> 사람들"),
@@ -316,7 +354,7 @@ T = [
  '노을이 보이는 밝은 공간이에요. 근처에 주차하기 편해요. 이곳에서 2017년부터 수업을 하고 있어요.'),
 ("Telefon:", "Phone:", "Телефон:", "전화:"),
 ("Wyznacz trasę", "Get directions", "Прокласти маршрут", "길찾기"),
-("Napisz na WhatsApp", "Message on WhatsApp", "Написати у WhatsApp", "WhatsApp으로 문의"),
+("Napisz na WhatsAppie", "Message us on WhatsApp", "Напишіть нам у WhatsApp", "WhatsApp으로 문의하기"),
 ("Mapa: JogaUpaya, ul. Życzliwa 11, Wrocław", "Map: JogaUpaya, ul. Życzliwa 11, Wrocław",
  "Мапа: JogaUpaya, вул. Życzliwa 11, Вроцлав", "지도: JogaUpaya, ul. Życzliwa 11, 브로츠와프"),
 # --- stopka
@@ -394,7 +432,7 @@ T = [
 ("Dobrze prowadzona joga bywa bezpieczna i pomocna. Najpierw zapytaj lekarza prowadzącego.", "Well-guided yoga can be safe and helpful. Ask your doctor first.", "Добре керована йога може бути безпечною і корисною. Спершу запитайте лікаря.", "잘 지도받은 요가는 안전하고 도움이 될 수 있어요. 먼저 담당 의사에게 확인하세요."),
 ("Joga dla seniorów: równowaga i ryzyko upadków", "Yoga for older adults: balance and the risk of falls", "Йога для старших: рівновага і ризик падінь", "시니어를 위한 요가: 균형과 낙상 예방"),
 ("Równowagę da się trenować w każdym wieku.", "Balance can be trained at any age.", "Рівновагу можна тренувати в будь-якому віці.", "균형은 어느 나이에서든 훈련할 수 있어요."),
-("Joga Iyengara a vinyasa: czym się różnią?", "Iyengar yoga vs vinyasa: what’s the difference?", "Йога Айєнгара чи віньяса: у чому різниця?", "아이엔가르 요가와 빈야사: 무엇이 다를까요?"),
+("Joga metodą Iyengara a vinyasa: czym się różnią?", "Iyengar yoga vs vinyasa: what’s the difference?", "Метод Айєнгара чи віньяса: у чому різниця?", "아이엔가르 메소드와 빈야사: 무엇이 다를까요?"),
 ("Ta sama tradycja, dwa różne tempa i sposoby pracy.", "The same tradition, two different paces and approaches.", "Одна традиція, два різні темпи і підходи.", "같은 전통, 다른 속도와 방식."),
 ("Czy joga pomaga na stres i sen?", "Does yoga help with stress and sleep?", "Чи допомагає йога зі стресом і сном?", "요가는 스트레스와 수면에 도움이 될까요?"),
 ("Dowody są obiecujące, ale wciąż niepełne.", "The evidence is promising, but still incomplete.", "Докази обнадійливі, але ще неповні.", "근거는 유망하지만 아직 충분하지 않아요."),
@@ -532,7 +570,7 @@ def build_lang(src, lang):
     block = pasek[i0:i1]
     rd = 'var zapisana="oryginalna"; try{zapisana=localStorage.getItem("upaya-kolory")||"oryginalna";}catch(e){}'
     assert block.count(rd) == 1
-    block = block.replace(rd, 'var zapisana="szalwia";')
+    block = block.replace(rd, 'var zapisana="wariant-a";')
     palette_js = "(function(){\n" + block + "})();\n"
     t = t.replace('<script src="../../baza.js"></script>', '<script>\n' + palette_js + '</script>\n<script src="../../baza.js"></script>')
     # przełącznik języka
@@ -611,7 +649,7 @@ if __name__ == "__main__":
     pl = inline_build(src)
     rd = 'var zapisana="oryginalna"; try{zapisana=localStorage.getItem("upaya-kolory")||"oryginalna";}catch(e){}'
     assert pl.count(rd) == 1, pl.count(rd)
-    pl = pl.replace(rd, 'var zapisana="szalwia";')
+    pl = pl.replace(rd, 'var zapisana="wariant-a";')
     open(V8 + "/index.html", "w", encoding="utf-8").write(pl)
     for k, v in report.items():
         print(k, "brakujące klucze:", len(v))
