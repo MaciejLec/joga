@@ -9,6 +9,11 @@ SRC = V8 + "/zrodlo.html"
 
 # (polski tekst z zrodlo.html, en, uk, ko)
 T = [
+("Kształt (podgląd):", "Shape (preview):", "Форма (перегляд):", "모양(미리보기):"),
+("Obecny kształt", "Current shape", "Поточна форма", "현재 모양"),
+("Kształt 1: ścięte rogi", "Shape 1: cut corners", "Форма 1: зрізані кути", "모양 1: 잘린 모서리"),
+("Kształt 2: łuk i kropla", "Shape 2: arc and drop", "Форма 2: дуга і краплина", "모양 2: 곡선과 물방울"),
+("Kształt 3: minimal", "Shape 3: minimal", "Форма 3: мінімалізм", "모양 3: 미니멀"),
 ("Boho: teal i rdza (mandala)", "Boho: teal and rust (mandala)", "Boho: бірюза і іржа (мандала)", "보호: 틸과 러스트(만다라)"),
 ("Amanecer: wschód (mandala)", "Amanecer: sunrise (mandala)", "Amanecer: схід сонця (мандала)", "아마네시에르: 일출(만다라)"),
 ("Oliwka i popiół (premium)", "Olive and ash (premium)", "Оливка і попіл (premium)", "올리브와 애쉬(프리미엄)"),

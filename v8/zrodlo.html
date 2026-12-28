@@ -278,6 +278,16 @@ header nav{order:4}
 header.baner .logo{transform:translateY(-6px)}
 /* komputer: po przewinięciu logo dokładnie na środku poziomo i pionowo, 15 px niżej */
 @media(min-width:761px){header.baner .mm{position:relative}header.baner .logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) translateY(15px)}}
+/* === Kształty do porównania (przełącznik w prawym dolnym rogu). Bez klasy = obecny wygląd === */
+html.ksztalt-1 .btn:not(.j){clip-path:polygon(14px 0,100% 0,100% 100%,0 100%);border-radius:0}
+html.ksztalt-1 .btn:not(.j):hover{border-radius:0}
+html.ksztalt-1 .kaf,html.ksztalt-1 .ludzie .foto,html.ksztalt-1 .szkola .foto,html.ksztalt-1 .galeria img,html.ksztalt-1 .sklepik .foto{clip-path:polygon(0 min(14%,56px),min(16%,120px) 0,100% 0,100% 100%,2% 100%)}
+html.ksztalt-2 .kaf,html.ksztalt-2 .ludzie .foto,html.ksztalt-2 .szkola .foto,html.ksztalt-2 .galeria img,html.ksztalt-2 .sklepik .foto,html.ksztalt-2 .para .foto,html.ksztalt-2 #pytania .foto{clip-path:none;border-radius:0 min(45%,160px) 0 0!important}
+html.ksztalt-2 .btn,html.ksztalt-2 .btn:hover{clip-path:none;border-radius:999px 999px 999px 0}
+html.ksztalt-3 .kaf,html.ksztalt-3 .ludzie .foto,html.ksztalt-3 .szkola .foto,html.ksztalt-3 .galeria img,html.ksztalt-3 .sklepik .foto,html.ksztalt-3 .para .foto,html.ksztalt-3 #pytania .foto{clip-path:none;border-radius:0!important}
+html.ksztalt-3 .trzy,html.ksztalt-3 .dwa,html.ksztalt-3 .dodatki,html.ksztalt-3 .opinie,html.ksztalt-3 .ludzie,html.ksztalt-3 .galeria,html.ksztalt-3 .szkola .w>div{filter:none}
+html.ksztalt-3 .btn:not(.j){background:transparent;color:var(--morze-d);box-shadow:inset 0 0 0 1.5px var(--morze-d);border-radius:0}
+html.ksztalt-3 .btn:not(.j):hover{background:var(--morze-d);color:var(--krem)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsActivityLocation", "name": "JogaUpaya", "description": "Joga metodą Iyengara dla początkujących we Wrocławiu, na Krzykach. Grupy do 15 osób.", "url": "https://maciejlec.github.io/joga/", "image": "https://maciejlec.github.io/joga/img/logo-biale.png", "telephone": "+48-792-512-308", "email": "szkola@jogaupaya.com", "address": {"@type": "PostalAddress", "streetAddress": "ul. Życzliwa 11, 2. piętro", "addressLocality": "Wrocław", "addressRegion": "dolnośląskie", "addressCountry": "PL"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.0675086, "longitude": 16.9878603}, "areaServed": [{"@type": "City", "name": "Wrocław"}, {"@type": "Place", "name": "Krzyki"}], "sameAs": ["https://www.facebook.com/jogaupaya/", "https://www.instagram.com/jogaupaya"]}</script>
 </head>
@@ -431,7 +441,7 @@ header.baner .logo{transform:translateY(-6px)}
   <ul><li><a href="https://wod.guru/grafik/jogaupaya">Grafik i zapisy</a></li><li><a href="#blog">Blog</a></li><li><a href="#cennik">Cennik</a></li><li><a href="#firmy">Joga dla firm</a></li><li><a href="#wynajem">Wynajem sali</a></li><li><a href="#voucher">Vouchery</a></li></ul>
   <ul><li><a href="https://www.instagram.com/jogaupaya">Instagram</a></li><li><a href="https://www.facebook.com/jogaupaya/">Facebook</a></li><li><a href="https://wa.me/48792512308">Napisz na WhatsAppie</a></li><li><span class="tbd">[regulamin]</span></li><li><span class="tbd">[polityka prywatności]</span></li></ul>
   <div class="jez" role="group" aria-label="Język"><a href="index.html" aria-current="page" lang="pl" class="fl" title="Polski" aria-label="Polski"><svg class="flag" viewBox="0 0 30 20" role="img" aria-hidden="true"><rect width="30" height="10" fill="#ffffff"/><rect y="10" width="30" height="10" fill="#dc143c"/></svg></a><a href="en/index.html" lang="en" class="fl" title="English" aria-label="English"><svg class="flag" viewBox="0 0 60 30" role="img" aria-hidden="true"><clipPath id="fl-s"><path d="M0,0v30h60v-30z"/></clipPath><clipPath id="fl-t"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><g clip-path="url(#fl-s)"><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#fl-t)" stroke="#c8102e" stroke-width="4"/></g><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#c8102e" stroke-width="6"/></svg></a><a href="uk/index.html" lang="uk" class="fl" title="Українська" aria-label="Українська"><svg class="flag" viewBox="0 0 30 20" role="img" aria-hidden="true"><rect width="30" height="10" fill="#005bbb"/><rect y="10" width="30" height="10" fill="#ffd500"/></svg></a><a href="ko/index.html" lang="ko" class="fl" title="한국어" aria-label="한국어"><svg class="flag" viewBox="0 0 30 20" role="img" aria-hidden="true"><rect width="30" height="20" fill="#ffffff"/><circle cx="15" cy="10" r="5" fill="#0047a0"/><path d="M10,10a5,5 0 0 1 10,0z" fill="#cd2e3a"/><g transform="rotate(-33.7 7.6 5.6)"><rect x="4.40" y="3.05" width="6.4" height="0.9"/><rect x="4.40" y="5.15" width="6.4" height="0.9"/><rect x="4.40" y="7.25" width="6.4" height="0.9"/></g><g transform="rotate(33.7 22.4 5.6)"><rect x="19.20" y="3.05" width="2.7" height="0.9"/><rect x="22.90" y="3.05" width="2.7" height="0.9"/><rect x="19.20" y="5.15" width="6.4" height="0.9"/><rect x="19.20" y="7.25" width="2.7" height="0.9"/><rect x="22.90" y="7.25" width="2.7" height="0.9"/></g><g transform="rotate(33.7 7.6 14.4)"><rect x="4.40" y="11.85" width="2.7" height="0.9"/><rect x="8.10" y="11.85" width="2.7" height="0.9"/><rect x="4.40" y="13.95" width="2.7" height="0.9"/><rect x="8.10" y="13.95" width="2.7" height="0.9"/><rect x="4.40" y="16.05" width="2.7" height="0.9"/><rect x="8.10" y="16.05" width="2.7" height="0.9"/></g><g transform="rotate(-33.7 22.4 14.4)"><rect x="19.20" y="11.85" width="6.4" height="0.9"/><rect x="19.20" y="13.95" width="2.7" height="0.9"/><rect x="22.90" y="13.95" width="2.7" height="0.9"/><rect x="19.20" y="16.05" width="6.4" height="0.9"/></g></svg></a></div>
-<div class="schemat schemat-f"><label for="schemat">Schemat kolorów (podgląd):</label> <select id="schemat"><option value="wariant-a">Wariant A: granat i żółty</option><option value="wariant-b">Wariant B: granat i drewno</option><option value="boho">Boho: teal i rdza (mandala)</option><option value="amanecer">Amanecer: wschód (mandala)</option><option value="oliwka">Oliwka i popiół (premium)</option><option value="szalwia-kamien">Szałwia i kamień (premium)</option><option value="spokojne">Spokojne zmysły (premium)</option></select></div>
+<div class="schemat schemat-f"><label for="schemat">Schemat kolorów (podgląd):</label> <select id="schemat"><option value="wariant-a">Wariant A: granat i żółty</option><option value="wariant-b">Wariant B: granat i drewno</option><option value="boho">Boho: teal i rdza (mandala)</option><option value="amanecer">Amanecer: wschód (mandala)</option><option value="oliwka">Oliwka i popiół (premium)</option><option value="szalwia-kamien">Szałwia i kamień (premium)</option><option value="spokojne">Spokojne zmysły (premium)</option></select><label for="ksztalt">Kształt (podgląd):</label> <select id="ksztalt"><option value="">Obecny kształt</option><option value="ksztalt-1">Kształt 1: ścięte rogi</option><option value="ksztalt-2">Kształt 2: łuk i kropla</option><option value="ksztalt-3">Kształt 3: minimal</option></select></div>
 <script>
 (function(){
   var P={
@@ -443,12 +453,15 @@ header.baner .logo{transform:translateY(-6px)}
     "szalwia-kamien":{"--morze":"#52514A","--morze-d":"#3C3B36","--brzoskw":"#A5957B","--mieta":"#E3E7DC","--krem":"#F7F5EE","--ink":"#2A2A26","--cta":"#76775A","--cta-ink":"#FFFFFF"},
     "spokojne":{"--morze":"#4A4F4B","--morze-d":"#363A37","--brzoskw":"#ADC1B6","--mieta":"#E9EEE9","--krem":"#F8F4EC","--ink":"#2A2D2B","--cta":"#ADC1B6","--cta-ink":"#1E2A30"}
   };
-  var s=document.getElementById("schemat"); if(!s) return;
-  var r=document.documentElement.style;
-  function zastosuj(id){ for(var k in P[id]) r.setProperty(k,P[id][k]); }
-  var z=null; try{z=localStorage.getItem("upaya-schemat-v8");}catch(e){}
+  var s=document.getElementById("schemat"), k=document.getElementById("ksztalt"); if(!s||!k) return;
+  var r=document.documentElement.style, h=document.documentElement;
+  function zastosuj(id){ for(var x in P[id]) r.setProperty(x,P[id][x]); }
+  function ustaw(id){ h.className=h.className.replace(/\bksztalt-\d\b/g,"").trim(); if(id) h.classList.add(id); }
+  var z=null, kz=null; try{z=localStorage.getItem("upaya-schemat-v8"); kz=localStorage.getItem("upaya-ksztalt-v8");}catch(e){}
   if(z&&P[z]){ s.value=z; zastosuj(z); }
+  if(kz!==null){ k.value=kz; ustaw(kz); }
   s.onchange=function(){ zastosuj(s.value); try{localStorage.setItem("upaya-schemat-v8",s.value);}catch(e){} };
+  k.onchange=function(){ ustaw(k.value); try{localStorage.setItem("upaya-ksztalt-v8",k.value);}catch(e){} };
 })();
 </script></div></footer>
 <div class="dol"><a href="#quiz">Dobierz zajęcia</a><a class="btn" href="https://wod.guru/grafik/jogaupaya">Zapisz się</a></div>
