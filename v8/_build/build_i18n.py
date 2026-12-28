@@ -366,7 +366,7 @@ T = [
 ("Mapa: JogaUpaya, ul. Życzliwa 11, Wrocław", "Map: JogaUpaya, ul. Życzliwa 11, Wrocław",
  "Мапа: JogaUpaya, вул. Życzliwa 11, Вроцлав", "지도: JogaUpaya, ul. Życzliwa 11, 브로츠와프"),
 # --- stopka
-("Joga metodą Iyengara<br>", "Iyengar yoga<br>", "Йога за методом Айєнгара<br>", "아이엔가르 요가<br>"),
+("Joga metodą Iyengara i nie tylko<br>", "Iyengar yoga and more<br>", "Йога за методом Айєнгара і не тільки<br>", "아이엔가르 요가 및 그 밖의 수업<br>"),
 (">Grafik i zapisy<", ">Schedule & booking<", ">Розклад і запис<", ">시간표 & 예약<"),
 ("[regulamin]", "[terms]", "[умови користування]", "[이용약관]"),
 ("[polityka prywatności]", "[privacy policy]", "[політика конфіденційності]", "[개인정보 처리방침]"),
