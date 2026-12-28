@@ -9,6 +9,9 @@ SRC = V8 + "/zrodlo.html"
 
 # (polski tekst z zrodlo.html, en, uk, ko)
 T = [
+("Schemat kolorów (podgląd):", "Colour scheme (preview):", "Колірна схема (перегляд):", "색상 테마(미리보기):"),
+("Wariant A: granat i żółty", "Variant A: navy and yellow", "Варіант A: темно-синій і жовтий", "A안: 네이비와 옐로"),
+("Wariant B: granat i drewno", "Variant B: navy and wood", "Варіант B: темно-синій і деревний", "B안: 네이비와 우드"),
 # --- przebudowa 2026: nowe elementy
 ("Na wiadomości odpisujemy na WhatsAppie. Na Facebooku i Instagramie pokazujemy, co u nas słychać, ale nie odbieramy tam wiadomości.",
  "We reply to messages on WhatsApp. On Facebook and Instagram we show what’s new at the studio, but we don’t take messages there.",
