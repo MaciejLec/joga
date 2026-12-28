@@ -578,7 +578,7 @@ def build_lang(src, lang):
     block = pasek[i0:i1]
     rd = 'var zapisana="oryginalna"; try{zapisana=localStorage.getItem("upaya-kolory")||"oryginalna";}catch(e){}'
     assert block.count(rd) == 1
-    block = block.replace(rd, 'var zapisana="wariant-a";')
+    block = block.replace(rd, 'var zapisana="wariant-a"; try{zapisana=localStorage.getItem("upaya-schemat-v8")||"wariant-a";}catch(e){}')
     palette_js = "(function(){\n" + block + "})();\n"
     t = t.replace('<script src="../../baza.js"></script>', '<script>\n' + palette_js + '</script>\n<script src="../../baza.js"></script>')
     # przełącznik języka
@@ -657,7 +657,7 @@ if __name__ == "__main__":
     pl = inline_build(src)
     rd = 'var zapisana="oryginalna"; try{zapisana=localStorage.getItem("upaya-kolory")||"oryginalna";}catch(e){}'
     assert pl.count(rd) == 1, pl.count(rd)
-    pl = pl.replace(rd, 'var zapisana="wariant-a";')
+    pl = pl.replace(rd, 'var zapisana="wariant-a"; try{zapisana=localStorage.getItem("upaya-schemat-v8")||"wariant-a";}catch(e){}')
     open(V8 + "/index.html", "w", encoding="utf-8").write(pl)
     for k, v in report.items():
         print(k, "brakujące klucze:", len(v))
