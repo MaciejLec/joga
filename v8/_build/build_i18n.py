@@ -9,6 +9,7 @@ SRC = V8 + "/zrodlo.html"
 
 # (polski tekst z zrodlo.html, en, uk, ko)
 T = [
+("Joga metodą Iyengara dla początkujących we Wrocławiu, na Krzykach. Grupy do 15 osób.", "Iyengar yoga for beginners in Wrocław, Krzyki. Groups of up to 15.", "Йога за методом Айєнгара для початківців у Вроцлаві, на Кшиках. Групи до 15 осіб.", "브로츠와프 크시키의 입문자를 위한 아이엔가르 요가. 최대 15명 소그룹."),
 ("Kształt (podgląd):", "Shape (preview):", "Форма (перегляд):", "모양(미리보기):"),
 ("Obecny kształt", "Current shape", "Поточна форма", "현재 모양"),
 ("Kształt 1: ścięte rogi", "Shape 1: cut corners", "Форма 1: зрізані кути", "모양 1: 잘린 모서리"),
