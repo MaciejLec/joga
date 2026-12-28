@@ -9,6 +9,11 @@ SRC = V8 + "/zrodlo.html"
 
 # (polski tekst z zrodlo.html, en, uk, ko)
 T = [
+("Boho: teal i rdza (mandala)", "Boho: teal and rust (mandala)", "Boho: бірюза і іржа (мандала)", "보호: 틸과 러스트(만다라)"),
+("Amanecer: wschód (mandala)", "Amanecer: sunrise (mandala)", "Amanecer: схід сонця (мандала)", "아마네시에르: 일출(만다라)"),
+("Oliwka i popiół (premium)", "Olive and ash (premium)", "Оливка і попіл (premium)", "올리브와 애쉬(프리미엄)"),
+("Szałwia i kamień (premium)", "Sage and stone (premium)", "Шавлія і камінь (premium)", "세이지와 스톤(프리미엄)"),
+("Spokojne zmysły (premium)", "Serene senses (premium)", "Спокійні відчуття (premium)", "고요한 감각(프리미엄)"),
 ("Schemat kolorów (podgląd):", "Colour scheme (preview):", "Колірна схема (перегляд):", "색상 테마(미리보기):"),
 ("Wariant A: granat i żółty", "Variant A: navy and yellow", "Варіант A: темно-синій і жовтий", "A안: 네이비와 옐로"),
 ("Wariant B: granat i drewno", "Variant B: navy and wood", "Варіант B: темно-синій і деревний", "B안: 네이비와 우드"),

@@ -6,21 +6,21 @@
   // Schematy kolorów: p = główny, pd = główny ciemny, a = akcent (przyciski), t = jasne tło sekcji, bg = tło strony, ink = tekst
   var PALETY=[
     {id:"oryginalna",nazwa:"Oryginalne kolory"},
-    {id:"szalwia",nazwa:"Szałwia (zieleń logo)",p:"#4f6b57",pd:"#3b5243",a:"#d9a05b",t:"#e8efe9",bg:"#f7f5ef",ink:"#23302a"},
-    {id:"terakota",nazwa:"Terakota",p:"#9a4a2f",pd:"#763621",a:"#e9b872",t:"#f6e7dc",bg:"#fbf5ef",ink:"#2e211c"},
-    {id:"ocean",nazwa:"Ocean",p:"#1f4e79",pd:"#153a5b",a:"#f2b544",t:"#e3edf6",bg:"#f6f9fc",ink:"#1a2633"},
-    {id:"lawenda",nazwa:"Lawenda",p:"#5b4b8a",pd:"#45386b",a:"#e8a0bf",t:"#eeeaf7",bg:"#faf8fd",ink:"#26213a"},
-    {id:"grafit",nazwa:"Grafit i złoto",p:"#2f2f33",pd:"#1d1d20",a:"#c9a96e",t:"#ececea",bg:"#f7f6f3",ink:"#1d1d20"},
-    {id:"wariant-a",nazwa:"Wariant A: granat i żółty",p:"#2E4B5B",pd:"#223A48",a:"#DF9A7E",t:"#E4EDE7",bg:"#F9F6F0",ink:"#1E2A30",cta:"#E5B95C"},
-    {id:"wariant-b",nazwa:"Wariant B: granat i drewno",p:"#2E4B5B",pd:"#223A48",a:"#CFA67B",t:"#E8EEE8",bg:"#FAF8F5",ink:"#1E2A30",cta:"#D98A6C"}
+    {id:"wariant-a",nazwa:"Wariant A: granat i żółty",p:"#2E4B5B",pd:"#223A48",a:"#DF9A7E",t:"#E4EDE7",bg:"#F9F6F0",ink:"#1E2A30",cta:"#E5B95C",ctaInk:"#1E2A30"},
+    {id:"wariant-b",nazwa:"Wariant B: granat i drewno",p:"#2E4B5B",pd:"#223A48",a:"#CFA67B",t:"#E8EEE8",bg:"#FAF8F5",ink:"#1E2A30",cta:"#D98A6C",ctaInk:"#1E2A30"},
+    {id:"boho",nazwa:"Boho: teal i rdza (mandala)",p:"#204C55",pd:"#173840",a:"#A55033",t:"#E4ECEA",bg:"#F7F1E8",ink:"#1E2A2C",cta:"#A55033",ctaInk:"#FFFFFF"},
+    {id:"amanecer",nazwa:"Amanecer: wschód (mandala)",p:"#5E5840",pd:"#433E2E",a:"#DFA18C",t:"#F3E6E0",bg:"#FBF5F2",ink:"#2E2A22",cta:"#C98A72",ctaInk:"#1E1A14"},
+    {id:"oliwka",nazwa:"Oliwka i popiół (premium)",p:"#3A4A31",pd:"#2B3824",a:"#94724C",t:"#E6E0D2",bg:"#F6F2EA",ink:"#262A22",cta:"#707751",ctaInk:"#FFFFFF"},
+    {id:"szalwia-kamien",nazwa:"Szałwia i kamień (premium)",p:"#52514A",pd:"#3C3B36",a:"#A5957B",t:"#E3E7DC",bg:"#F7F5EE",ink:"#2A2A26",cta:"#76775A",ctaInk:"#FFFFFF"},
+    {id:"spokojne",nazwa:"Spokojne zmysły (premium)",p:"#4A4F4B",pd:"#363A37",a:"#ADC1B6",t:"#E9EEE9",bg:"#F8F4EC",ink:"#2A2D2B",cta:"#ADC1B6",ctaInk:"#1E2A30"}
   ];
   function zastosuj(id){
     var r=document.documentElement.style;
-    ["--morze","--morze-d","--brzoskw","--mieta","--krem","--ink","--terra","--terra-d","--oliwka","--akcent","--cta"].forEach(function(v){r.removeProperty(v);});
+    ["--morze","--morze-d","--brzoskw","--mieta","--krem","--ink","--terra","--terra-d","--oliwka","--akcent","--cta","--cta-ink"].forEach(function(v){r.removeProperty(v);});
     var p=PALETY.filter(function(x){return x.id===id;})[0];
     if(!p||!p.p) return;
     var m={"--morze":p.p,"--morze-d":p.pd,"--brzoskw":p.a,"--mieta":p.t,"--krem":p.bg,"--ink":p.ink,
-           "--terra":p.p,"--terra-d":p.pd,"--oliwka":p.pd,"--akcent":p.p,"--cta":p.cta||p.p};
+           "--terra":p.p,"--terra-d":p.pd,"--oliwka":p.pd,"--akcent":p.p,"--cta":p.cta||p.p,"--cta-ink":p.ctaInk||p.ink||"#1E2A30"};
     for(var k in m) r.setProperty(k,m[k]);
   }
   var zapisana="oryginalna"; try{zapisana=localStorage.getItem("upaya-kolory")||"oryginalna";}catch(e){}
